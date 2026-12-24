@@ -1,0 +1,13 @@
+services:
+  lmms:
+    build: .
+    image: lmms-render:1.2.2
+    container_name: lmms-render
+    volumes:
+      - ./projects:/projects
+      - ./renders:/renders
+    environment:
+      QT_QPA_PLATFORM: offscreen
+    restart: unless-stopped
+    # kein Audio-Device nötig fürs Rendering, keine Ports / kein Exposing
+    command: ["sleep", "infinity"]

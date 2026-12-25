@@ -6,7 +6,7 @@ there is no official Docker image, so this repo builds one and documents the hea
 and the `.mmp` quirks we learned the hard way.
 
 **Bring your own `.mmp`** — this repository ships only our wrappers, scripts and docs, no audio and
-no project files. See [LICENSE](LICENSE) for the split between our proprietary bits and third-party software.
+no project files. See [LICENSE](LICENSE) for the MIT license of our wrapper files and the license notes for third-party software.
 
 ## What it is
 
@@ -84,7 +84,7 @@ You supply the project (or your own generator) — the stack renders whatever va
 | `Dockerfile` | Debian bookworm + apt lmms/ffmpeg/fluid-soundfont-gm |
 | `compose.yaml` | service, relative `./projects` + `./renders` volumes, no ports |
 | `scripts/run_render.sh` | build + render your own project (placeholder path) |
-| `LICENSE` | proprietary for our bits + third-party clarifications |
+| `LICENSE` | MIT for our wrapper files + third-party clarifications |
 
 ## License
 

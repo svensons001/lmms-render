@@ -88,6 +88,6 @@ You supply the project (or your own generator) — the stack renders whatever va
 
 ## License
 
-Our scripts/configs/docs: **© 2026 Sven Hotzkow — all rights reserved** (proprietary, no open-source grant).
+MIT License - Copyright (c) 2026 Sven Hotzkow
 LMMS itself is © the LMMS team (GPLv2); Debian packages and FluidR3 belong to their respective owners.
 We ship only our wrappers/scripts/docs. Contact: GitHub [@svensons001](https://github.com/svensons001).

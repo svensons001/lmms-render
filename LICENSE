@@ -1,38 +1,21 @@
-LMMS-RENDER (HEADLESS RENDERING STACK) — PROPRIETARY LICENSE / PROPRIETÄRE LIZENZ
+MIT License
 
-Copyright (c) 2026 Sven Hotzkow — Alle Rechte vorbehalten / All rights reserved.
+Copyright (c) 2026 Sven Hotzkow
 
-SCOPE / GELTUNGSBEREICH
-This license covers ONLY the original wrapper scripts, configuration files, generator
-examples and documentation authored in this repository (the "our bits").
-Diese Lizenz gilt NUR für die eigenen Wrapper-Skripte, Konfigurationsdateien,
-Generator-Beispiele und die Dokumentation in diesem Repository.
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
 
-THIRD-PARTY SOFTWARE / DRITTSOFTWARE (NOT covered by the proprietary grant above)
-- LMMS itself is (c) the LMMS team and licensed under the GNU GPLv2.
-  LMMS selbst ist (c) das LMMS-Team und steht unter der GNU GPLv2.
-- The Debian packages (including lmms, ffmpeg, xvfb) belong to their respective
-  authors and licenses. Die Debian-Pakete gehören ihren jeweiligen Autoren/Lizenzen.
-- The FluidR3 General MIDI SoundFont (fluid-soundfont-gm) belongs to its respective
-  owners and license. Die FluidR3-SoundFont gehört ihren jeweiligen Inhabern/Lizenzen.
-We distribute none of these third-party works here; the Dockerfile fetches them from
-Debian at build time. Wir liefern diese Drittwerke nicht aus; das Dockerfile bezieht
-sie beim Build aus Debian.
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
 
-BEDINGUNGEN / TERMS (for "our bits")
-1. Eigentum / Ownership. The scripts, configs and docs are the exclusive property of
-   Sven Hotzkow. Die Skripte, Konfigurationen und Doku sind ausschließliches Eigentum
-   von Sven Hotzkow.
-2. Keine Open-Source-Lizenz / No open-source grant. No open-source license of any kind
-   (including MIT or PolyForm) is granted for "our bits". Es wird keine Open-Source-Lizenz
-   jedweder Art (auch nicht MIT oder PolyForm) für unsere Teile gewährt.
-3. Keine Weiterverbreitung / No redistribution. Copying, uploading, hosting, sharing or
-   republication of "our bits", in whole or in part, without prior written permission
-   from Sven Hotzkow is prohibited. Weiterverbreitung, Upload, Hosting, Sharing oder
-   erneute Veröffentlichung unserer Teile, ganz oder teilweise, ohne vorherige
-   schriftliche Genehmigung von Sven Hotzkow ist untersagt.
-4. Kontakt / Contact. Permission requests: GitHub @svensons001.
-
-Ohne schriftliche Genehmigung von Sven Hotzkow ist jede Nutzung über das private
-Studium und den eigenen Gebrauch hinaus untersagt. / Without written permission from
-Sven Hotzkow, any use beyond private study and personal use is prohibited.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
